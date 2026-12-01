@@ -1,0 +1,16 @@
+{
+  "command": "dev",
+  "root": "/media/extra/ProgramacaoPratica/newPortfolio",
+  "configFile": null,
+  "mode": "development",
+  "pid": 11743,
+  "startTime": "linux:1796123350:707148",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": [
+      "http://192.168.1.6:5173/"
+    ]
+  }
+}
