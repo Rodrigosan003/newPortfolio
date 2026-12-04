@@ -445,7 +445,7 @@ span {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .contact .contact-links {
+  .contact {
     width: 80%;
   }
 }
