@@ -317,6 +317,10 @@ span {
   margin-bottom: 3rem;
 }
 
+.contact form .input-box {
+  
+}
+
 .footer {
   display: flex;
   justify-content: space-between;
