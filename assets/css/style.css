@@ -327,6 +327,8 @@ span {
 .contact form textarea {
   width: 100%;
   padding: 1.5rem;
+  font-size: 1.6rem;
+  color: var(--text-color);
 }
 
 .footer {
