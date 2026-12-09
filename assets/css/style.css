@@ -331,6 +331,7 @@ span {
   color: var(--text-color);
   background: var(--second-bg-color);
   border-radius: .8rem;
+  margin: .7rem 0;
 }
 
 .footer {
