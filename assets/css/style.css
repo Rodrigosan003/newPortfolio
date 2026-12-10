@@ -516,8 +516,8 @@ span {
     height: 30rem;
   }
 
-  .contact {
-    width: 90%;
+  .contact form .input-box input {
+    width: 100%;
   }
 
   .footer {
