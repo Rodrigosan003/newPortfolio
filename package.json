@@ -1,0 +1,19 @@
+{
+  "name": "newportfolio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rodrigosan003/newPortfolio.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Rodrigosan003/newPortfolio/issues"
+  },
+  "homepage": "https://github.com/Rodrigosan003/newPortfolio#readme"
+}
