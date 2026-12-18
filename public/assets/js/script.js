@@ -57,3 +57,67 @@ const typed = new Typed(".multiple-text", {
   backDelay: 1000,
   loop: true,
 });
+
+// ==========================================
+// ENVIO DO FORMULÁRIO DE CONTATO
+// ==========================================
+const contactForm = document.getElementById("contact-form");
+const formLoadedAtInput = document.getElementById("formLoadedAt");
+const formStatus = document.getElementById("form-status");
+const submitBtn = document.getElementById("submit-btn");
+
+if (formLoadedAtInput) {
+  formLoadedAtInput.value = Date.now();
+}
+
+if (contactForm) {
+  contactForm.addEventListener("submit", async (e) => {
+    e.preventDefault();
+
+    submitBtn.disabled = true;
+    submitBtn.value = "Enviando...";
+    formStatus.textContent = "";
+    formStatus.className = "form-status";
+
+    const payload = {
+      name: contactForm.name.value,
+      email: contactForm.email.value,
+      phone: contactForm.phone.value,
+      subject: contactForm.subject.value,
+      message: contactForm.message.value,
+      website_honey: contactForm.website_honey.value,
+      formLoadedAt: formLoadedAtInput.value,
+    };
+
+    try {
+      // CONFIGURAÇÃO NECESSÁRIA:
+      // Se rodar tudo pelo Node (acessando http://localhost:3000), mantenha '/api/contact'.
+      // Se abrir o HTML pelo Live Server (porta 5500), altere para 'http://localhost:3000/api/contact'
+      // e configure FRONTEND_URL=http://127.0.0.1:5500 no arquivo .env.
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(payload),
+      });
+
+      const data = await response.json();
+
+      formStatus.textContent = data.message;
+      formStatus.classList.add(data.success ? "success" : "error");
+
+      if (data.success) {
+        contactForm.reset();
+        formLoadedAtInput.value = Date.now();
+      }
+    } catch (error) {
+      formStatus.textContent =
+        "Erro ao conectar com o servidor. Tente novamente mais tarde.";
+      formStatus.classList.add("error");
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.value = "Enviar Mensagem";
+    }
+  });
+}
