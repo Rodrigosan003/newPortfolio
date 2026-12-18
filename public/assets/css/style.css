@@ -557,3 +557,32 @@ span {
     margin-top: 2rem;
   }
 }
+
+/* Estilos do formulário de contato (Anti-spam e feedback) */
+.honeypot-field {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.contact form .btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.form-status {
+  margin-top: 1.5rem;
+  font-size: 1.6rem;
+  font-weight: 500;
+  min-height: 2.4rem;
+}
+
+.form-status.success {
+  color: var(--main-color);
+}
+
+.form-status.error {
+  color: #ff6b6b;
+}
