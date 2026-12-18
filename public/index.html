@@ -231,6 +231,24 @@
           placeholder="Sua Mensagem"
         ></textarea>
         <input type="submit" value="Enviar Mensagem" class="btn" />
+
+        <!-- ANTI-SPAM: Campo Honeypot (invisível para humanos, bots preenchem) -->
+        <div class="honeypot-field" aria-hidden="true">
+          <label for="website_honey">Não preencha este campo</label>
+          <input
+            type="text"
+            id="website_honey"
+            name="website_honey"
+            tabindex="-1"
+            autocomplete="off"
+          />
+        </div>
+
+        <!-- ANTI-SPAM: Timestamp de quando a página abriu -->
+        <input type="hidden" id="formLoadedAt" name="formLoadedAt" />
+
+        <input type="submit" value="Enviar Mensagem" class="btn" id="submit-btn" />
+        <p id="form-status" class="form-status"></p>
       </form>
     </section>
     <!-- footer  -->
