@@ -93,7 +93,7 @@ if (contactForm) {
       // CONFIGURAÇÃO NECESSÁRIA:
       // Se rodar tudo pelo Node (acessando http://localhost:3000), mantenha '/api/contact'.
       // Se abrir o HTML pelo Live Server (porta 5500), altere para 'http://localhost:3000/api/contact'
-      // e configure FRONTEND_URL=http://127.0.0.1:5500 no arquivo .env..
+      // e configure FRONTEND_URL=http://127.0.0.1:5500 no arquivo .env.
       const response = await fetch("/api/contact", {
         method: "POST",
         headers: {
