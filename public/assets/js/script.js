@@ -79,15 +79,8 @@ if (contactForm) {
     formStatus.textContent = "";
     formStatus.className = "form-status";
 
-    const payload = {
-      name: contactForm.name.value,
-      email: contactForm.email.value,
-      phone: contactForm.phone.value,
-      subject: contactForm.subject.value,
-      message: contactForm.message.value,
-      website_honey: contactForm.website_honey.value,
-      formLoadedAt: formLoadedAtInput.value,
-    };
+    const formData = new FormData(contactForm);
+    const payload = Object.fromEntries(formData.entries());
 
     try {
       // CONFIGURAÇÃO NECESSÁRIA:
