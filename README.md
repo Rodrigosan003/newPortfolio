@@ -4,4 +4,4 @@
 
 [Clique aqui para acessar.]( )
 
-![imagem do site portfólio]()
+![imagem do site portfólio](./public/assets/images/desktop.png)
