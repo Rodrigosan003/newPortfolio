@@ -1,9 +1,6 @@
 # Site portfólio
 
 ## Feito para demonstrar meus trabalhos.
-
-
-
 ![imagem do site portfólio](./public/assets/images/desktop.png)
 
 # Rodrigo Anastácio — Portfólio
